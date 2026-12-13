@@ -1,0 +1,32 @@
+@host = http://localhost:5020
+
+### List all inspections
+GET {{host}}/keuringen
+
+### Get one inspection
+GET {{host}}/keuringen/1
+
+### Create an inspection
+POST {{host}}/keuringen
+Content-Type: application/json
+
+{
+  "type": "Liften",
+  "locatie": "Drogenbos",
+  "datum": "2027-01-05",
+  "status": "Gepland"
+}
+
+### Update an inspection
+PUT {{host}}/keuringen/1
+Content-Type: application/json
+
+{
+  "type": "Elektrische installatie",
+  "locatie": "Berchem",
+  "datum": "2026-12-20",
+  "status": "Afgekeurd"
+}
+
+### Delete an inspection
+DELETE {{host}}/keuringen/3
